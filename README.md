@@ -1,5 +1,7 @@
 # Hi, I'm Daja (Day-jah) 👋
 
+![](https://komarev.com/ghpvc/?username=dajat&label=Profile%20views&color=blueviolet&style=flat-square)
+
 **Quality Assurance Analyst | Cloud & DevOps Engineering Foundations | CompTIA Security+**
 
 I bring professional experience in software automation, enterprise IT support, application validation and technical troubleshooting. My hands-on labs and automation projects connect those skills to Azure infrastructure, cloud networking, identity, security monitoring and continuous integration.
