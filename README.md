@@ -1,31 +1,31 @@
-![greetings (1)](https://user-images.githubusercontent.com/109401839/212478916-224c7588-ae9d-41bf-ad0f-228ab2e0d110.gif)
+# Hi, I'm Daja (Day-jah) 👋
 
-<h1>I'm Daja (Day-jah) :wave: </h1>
+**Quality Assurance Analyst | Cloud & DevOps Engineering Foundations | CompTIA Security+**
 
-![](https://komarev.com/ghpvc/?username=dajat&label=Profile%20views&color=blueviolet&style=flat-square)
+I bring professional experience in software automation, enterprise IT support, application validation and technical troubleshooting. My hands-on labs and automation projects connect those skills to Azure infrastructure, cloud networking, identity, security monitoring and continuous integration.
 
-<h2>:computer:Projects:</h2>
+## Featured engineering projects
 
-<h3>Automation Testing</h3>
+| Project | What it demonstrates |
+| --- | --- |
+| [30 Days to Automation](https://github.com/dajat/30DaysToAutomation) | GitHub Actions, Playwright, JavaScript, Linux-based and containerized CI, reproducible dependencies, automated quality checks and failure investigation |
+| [Azure Cloud SOC & Honeynet](https://github.com/dajat/Cloud_SOC) | Azure VMs, virtual networks, NSGs, Key Vault, Log Analytics, Sentinel and security hardening; observed incidents fell from 160 to 0 across two 24-hour lab measurement periods |
+| [Active Directory on Azure](https://github.com/dajat/configure-ad) | Windows Server, Azure VM configuration, static private IP addressing and directory services |
+| [Azure Networking & Security Groups](https://github.com/dajat/nsg-protocols) | Windows and Ubuntu VMs, NSG rules, Wireshark and connectivity diagnostics |
+| [Automated Entra ID Onboarding](https://github.com/dajat/iam_autousercreation) | Microsoft Forms, Power Automate, directory account provisioning and dynamic group membership |
+| [Entra ID–Okta SAML Federation](https://github.com/dajat/iam_federation) | Federated authentication, application assignment, identity mapping and sign-in troubleshooting |
 
-- [30 Days To Automation: PlayWright and JavaScript](https://github.com/dajat/30DaysToAutomation)
-- [CI/CD Integration with GitHub Actions](https://github.com/dajat/CI-CD)
-- [Engineering Challenges and Root Cause Analysis](https://github.com/dajat/ET-Challenges)
+## Supporting labs and technical documentation
 
-<h3>Identity Access Management (IAM)</h3>  
+- **DevOps and troubleshooting:** [CI smoke testing](https://github.com/dajat/CI-CD) · [Engineering challenges and RCA](https://github.com/dajat/ET-Challenges) · [Linux permissions](https://github.com/dajat/linux)
+- **Cloud networking and systems:** [DNS](https://github.com/dajat/DNS-Azure) · [File shares and permissions](https://github.com/dajat/network-file-share) · [Group Policy](https://github.com/dajat/gp-policy) · [Windows Server updates](https://github.com/dajat/ws-updates) · [Virtualization](https://github.com/dajat/hyper-v-demo) · [VPN fundamentals](https://github.com/dajat/vpn-discover)
+- **Security:** [Vulnerability assessment](https://github.com/dajat/vulnerability-assessment) · [SIEM lab](https://github.com/dajat/SIEM_tutorial) · [Security audit](https://github.com/dajat/audit)
+- **IT operations:** [osTicket installation](https://github.com/dajat/osticket-prereqs) · [Configuration](https://github.com/dajat/post-install-config) · [Ticket lifecycle](https://github.com/dajat/ticket-lifecycle)
 
-- [Automated User Creation](https://github.com/dajat/iam_autousercreation)
-- [Active Directory Federation](https://github.com/dajat/iam_federation)
+## Next engineering milestones
 
-<h3>Cybersecurity</h3>
+- Rebuild Azure lab infrastructure using Terraform and automated validation.
+- Build and scan an application container, deploy it to Azure and run post-deployment smoke tests.
+- Develop Bash and PowerShell operational scripts, monitoring alerts and rollback procedures.
 
-- [Cloud SOC Project](https://github.com/dajat/cloud_SOC)
-- [Using Linux Commands for File Permissions](https://github.com/dajat/linux)
-- [Vulnerability Management](https://github.com/dajat/vulnerability-assessment)
-- [Security Information and Event Management](https://github.com/dajat/SIEM_tutorial)
-
-<!-- <h3>Microsoft Azure</h3>
-  
-- [Configuring Active Directory](https://github.com/dajat/configure-ad) | [Understanding DNS in Domain Controller](https://github.com/dajat/DNS-Azure) | [Network File Shares and Permissions](https://github.com/dajat/network-file-share)
-- [Windows Server Updates](https://github.com/dajat/ws-updates) | [Group Policy Management](https://github.com/dajat/gp-policy) | [Virtual Private Networks](https://github.com/dajat/vpn-discover)
-- [osTicket: Prerequisites and Installation](https://github.com/dajat/osticket-prereqs) | [osTicket: Post-Installation Configuration](https://github.com/dajat/post-install-config) | [osTicket: Ticket Lifecycle Examples](https://github.com/dajat/ticket-lifecycle) -->
+These are learning goals, not completed projects. The portfolio includes guided labs and hands-on exercises; see each repository for implementation details and verification limitations.
