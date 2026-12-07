@@ -20,7 +20,7 @@ I bring professional experience in software automation, enterprise IT support, a
 ## Supporting labs and technical documentation
 
 - **DevOps and troubleshooting:** [CI smoke testing](https://github.com/dajat/CI-CD) · [Engineering challenges and RCA](https://github.com/dajat/ET-Challenges) · [Linux permissions](https://github.com/dajat/linux)
-- **Cloud networking and systems:** [DNS](https://github.com/dajat/DNS-Azure) · [File shares and permissions](https://github.com/dajat/network-file-share) · [Group Policy](https://github.com/dajat/gp-policy) · [Windows Server updates](https://github.com/dajat/ws-updates) · [Virtualization](https://github.com/dajat/hyper-v-demo) · [VPN fundamentals](https://github.com/dajat/vpn-discover)
+- **Cloud networking and systems:** [DNS](https://github.com/dajat/DNS-Azure) · [File shares and permissions](https://github.com/dajat/network-file-share) · [Virtualization](https://github.com/dajat/hyper-v-demo) · [VPN fundamentals](https://github.com/dajat/vpn-discover)
 <!-- **Security:** [Vulnerability assessment](https://github.com/dajat/vulnerability-assessment) · [SIEM lab](https://github.com/dajat/SIEM_tutorial) · [Security audit](https://github.com/dajat/audit) 
 - **IT operations:** [osTicket installation](https://github.com/dajat/osticket-prereqs) · [Configuration](https://github.com/dajat/post-install-config) · [Ticket lifecycle](https://github.com/dajat/ticket-lifecycle) -->
 
