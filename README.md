@@ -26,7 +26,7 @@ I bring professional experience in software automation, enterprise IT support, a
 
 ## Next engineering milestones
 
-- Rebuild Azure lab infrastructure using Terraform and automated validation.
+- Rebuild Azure lab (using AWS) infrastructure using Terraform and automated validation.
 - Build and scan an application container, deploy it to Azure and run post-deployment smoke tests.
 - Develop Bash and PowerShell operational scripts, monitoring alerts and rollback procedures.
 
