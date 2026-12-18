@@ -4,12 +4,13 @@
 
 **Quality Assurance Analyst | Cloud & DevOps Engineering Foundations | CompTIA Security+**
 
-I bring professional experience in software automation, enterprise IT support, application validation and technical troubleshooting. My hands-on labs and automation projects connect those skills to Azure infrastructure, cloud networking, security monitoring and continuous integration.
+I bring professional experience in software automation, enterprise IT support, application validation and technical troubleshooting. My hands-on labs and automation projects connect those skills to AWS and Azure infrastructure, cloud networking, security monitoring and continuous integration.
 
 ## Featured engineering projects
 
 | Project | What it demonstrates |
 | --- | --- |
+| [AWS EC2 Provisioning & NGINX Automation](https://github.com/dajat/aws-terraform-ansible-webservers) | Terraform IaC, Ansible, AWS EC2, VPC routing, S3 gateway endpoints, Linux and SSH troubleshooting; configured three web servers with zero failed or unreachable hosts in the original lab |
 | [30 Days to Automation](https://github.com/dajat/30DaysToAutomation) | GitHub Actions, Playwright, JavaScript, Linux-based and containerized CI, reproducible dependencies, automated quality checks and failure investigation |
 | [Azure Cloud SOC & Honeynet](https://github.com/dajat/Cloud_SOC) | Azure VMs, virtual networks, NSGs, Key Vault, Log Analytics, Sentinel and security hardening; observed incidents fell from 160 to 0 across two 24-hour lab measurement periods |
 | [Active Directory on Azure](https://github.com/dajat/configure-ad) | Windows Server, Azure VM configuration, static private IP addressing and directory services |
