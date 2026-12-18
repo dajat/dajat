@@ -23,11 +23,3 @@ I bring professional experience in software automation, enterprise IT support, a
 - **Cloud networking and systems:** [DNS](https://github.com/dajat/DNS-Azure) · [File shares and permissions](https://github.com/dajat/network-file-share) · [Virtualization](https://github.com/dajat/hyper-v-demo) · [VPN fundamentals](https://github.com/dajat/vpn-discover)
 <!-- **Security:** [Vulnerability assessment](https://github.com/dajat/vulnerability-assessment) · [SIEM lab](https://github.com/dajat/SIEM_tutorial) · [Security audit](https://github.com/dajat/audit) 
 - **IT operations:** [osTicket installation](https://github.com/dajat/osticket-prereqs) · [Configuration](https://github.com/dajat/post-install-config) · [Ticket lifecycle](https://github.com/dajat/ticket-lifecycle) -->
-
-## Next engineering milestones
-
-- Rebuild Azure lab (using AWS) infrastructure using Terraform and automated validation.
-- Build and scan an application container, deploy it to Azure and run post-deployment smoke tests.
-- Develop Bash and PowerShell operational scripts, monitoring alerts and rollback procedures.
-
-These are learning goals, not completed projects. The portfolio includes guided labs and hands-on exercises.
