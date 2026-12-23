@@ -14,7 +14,7 @@ I bring professional experience in software automation, enterprise IT support, a
 | [30 Days to Automation](https://github.com/dajat/30DaysToAutomation) | GitHub Actions, Playwright, JavaScript, Linux-based and containerized CI, reproducible dependencies, automated quality checks and failure investigation |
 | [Azure Cloud SOC & Honeynet](https://github.com/dajat/Cloud_SOC) | Azure VMs, virtual networks, NSGs, Key Vault, Log Analytics, Sentinel and security hardening; observed incidents fell from 160 to 0 across two 24-hour lab measurement periods |
 | [Active Directory on Azure](https://github.com/dajat/configure-ad) | Windows Server, Azure VM configuration, static private IP addressing and directory services |
-| [Azure Networking & Security Groups](https://github.com/dajat/nsg-protocols) | Windows and Ubuntu VMs, NSG rules, Wireshark and connectivity diagnostics |
+| [AWS Cloud Migration](https://github.com/dajat/aws-wordpress-cloud-migration) | Using Terraform (Iac) to build out a host server and installing Apache, WordPress, and mySQL web application and database management |
 <!--| [Automated Entra ID Onboarding](https://github.com/dajat/iam_autousercreation) | Microsoft Forms, Power Automate, directory account provisioning and dynamic group membership |
 | [Entra ID–Okta SAML Federation](https://github.com/dajat/iam_federation) | Federated authentication, application assignment, identity mapping and sign-in troubleshooting | -->
 
