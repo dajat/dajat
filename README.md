@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=dajat&label=Profile%20views&color=blueviolet&style=flat-square)
 
-**Cloud Engineer | Cloud & DevOps Engineering Foundations | CompTIA Security+**
+**Cloud & DevOps Engineering | AWS | Azure | Terraform | Ansible | Docker | Kubernetes | CI/CD**
 
 I bring professional experience in software automation, enterprise IT support, application validation and technical troubleshooting. My hands-on labs and automation projects connect those skills to AWS and Azure infrastructure, cloud networking, security monitoring and continuous integration.
 
