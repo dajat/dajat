@@ -22,7 +22,7 @@ I bring professional experience in software automation, enterprise IT support, a
 - **[Azure NSG Protocol Testing](https://github.com/dajat/nsg-protocols)** — Terraform network baseline, ICMP rule testing, and PowerShell connectivity checks.
 - **[Entra ID to Okta SAML Federation](https://github.com/dajat/iam_federation)** — identity federation and SAML validation.
 - **[Active Directory on Azure](https://github.com/dajat/configure-ad)** — Windows Server domain services and directory administration.
-- **[DNS on Azure](https://github.com/dajat/DNS-Azure)** · **[Network File Share](https://github.com/dajat/network-file-share)** · **[Group Policy](https://github.com/dajat/gp-policy)** · **[Windows Updates](https://github.com/dajat/ws-updates)**.
+- **[DNS on Azure](https://github.com/dajat/DNS-Azure)** · **[Network File Share](https://github.com/dajat/network-file-share)**
 
 ## Historical learning labs
 
